@@ -1,0 +1,88 @@
+=== WASALI FRONT-END CONTRACT (live Supabase, verified 2026-12-24) ===
+
+1. CONNECTION
+- Project URL: https://ujqfrnwrjytbzgaufjmj.supabase.co
+- Anon key: the publishable key. Keep it in ONE place per site (a config block or supabase-config.js that every page loads). Never a service_role key, never the same key pasted into several files.
+- One client, created once per page and reused:
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  var db = supabase.createClient(WASALI_URL, WASALI_ANON_KEY);
+
+2. AUTH
+- Sign in: db.auth.signInWithPassword({email, password}). The user never types an email; it is derived from the phone.
+- Canonical phone to email rule (same one the server enforces in admin_create_account): strip non-digits, drop a leading 00, drop a leading 20 when 12 digits remain, drop a leading 1 when 10 digits remain, then require ^01[0-9]{9}$ (11 digits starting 01). Email = those 11 digits + '@phone.wasali.app'. Client normalises; the server refuses anything that is not 11 digits with an Arabic error, so validate before submitting.
+  function wasaliEmail(raw){var d=(raw||'').replace(/\D/g,'');if(d.slice(0,2)==='00')d=d.slice(2);if(d.length===12&&d.slice(0,2)==='20')d='0'+d.slice(2);if(d.length===10&&d[0]==='1')d='0'+d;return /^01\d{9}$/.test(d)?d+'@phone.wasali.app':'';}
+- Customer sign-up: db.auth.signUp({email: wasaliEmail(phone), password, options:{data:{full_name, phone}}}). The DB trigger creates the profiles row with role 'customer'. Never put role 'admin' in metadata.
+- Courier sign-in by code: db.rpc('courier_email_by_code',{p_code}) returns the email (works signed out), then signInWithPassword. Only on the courier screen.
+- Session gives: user.id (uuid, equals profiles.id), user.email, access_token, expires_at. It does NOT give the role: read profiles.role by user.id. Never trust user_metadata for role.
+- Admin gate: profiles.role === 'admin'. Never a hardcoded email.
+
+3. TABLES  (? = nullable, the UI must guard it)
+profiles: id uuid PK (= auth.users.id, no default) | full_name text? | phone text? (raw as typed, NOT canonical) | email text? | role text NOT NULL default 'customer' (customer|courier|admin) | avatar_url text? | banned bool NOT NULL default false | banned_at timestamptz? | created_at, updated_at timestamptz NOT NULL default now()
+couriers: profile_id uuid PK -> profiles | code text? (sign-in code, compared upper/trimmed) | vehicle text? | active bool NOT NULL default true | rating numeric NOT NULL default 5.0 (0..5) | deliveries_count int NOT NULL default 0 | bio text? | created_at timestamptz NOT NULL default now()
+courier_availability: profile_id uuid PK -> profiles | is_online bool NOT NULL default false | is_available bool NOT NULL default false | lat float8? | lng float8? | updated_at timestamptz NOT NULL default now()
+courier_locations (append-only pings): id bigint PK identity | courier_id uuid NOT NULL -> profiles | order_id uuid? -> orders | lat float8 NOT NULL | lng float8 NOT NULL | accuracy float8? | heading float8? | speed float8? | updated_at timestamptz NOT NULL default now()
+orders: id uuid PK default gen_random_uuid() | order_no text NOT NULL UNIQUE default 'WS-'||seq (show THIS, never id) | customer_id uuid NOT NULL default auth.uid() -> profiles | courier_id uuid? -> profiles | kind text NOT NULL default 'deliver' (deliver|buy|ride) | title text? | shop_name text? | shop_phone text? | pickup_address text NOT NULL | pickup_lat float8? | pickup_lng float8? | dropoff_address text NOT NULL | dropoff_lat float8? | dropoff_lng float8? | dropoff_notes text? | customer_name text? | customer_phone text? | items jsonb NOT NULL default '[]' | items_count int NOT NULL default 0 | subtotal numeric? | delivery_fee numeric? | discount numeric NOT NULL default 0 | total numeric? | price numeric? | status text NOT NULL default 'pending_price' | payment_method text? (cash|vodafone|etisalat|instapay|wallet) | payment_ref text? | payment_proof_id uuid? -> payment_proofs | notes text? | cancel_reason text? | rating int? (1..5) | route_distance_km numeric? | route_duration_min int? | route_polyline text? | route_updated_at timestamptz? | accepted_at, preparing_at, picked_up_at, on_the_way_at, arrived_at, delivered_at, cancelled_at, rejected_at, price_agreed_at, approved_at, cash_collected_at, cash_settled_at timestamptz? | rejection_reason text? | approved bool GENERATED (read-only: true when status is confirmed/preparing/picked_up/on_the_way/arrived/delivered) | cash_amount numeric? | cash_collected_by uuid? | cash_settled_by uuid? | created_at, updated_at timestamptz NOT NULL default now(). items elements are free jsonb; use {name, qty, price}.
+order_events (audit, pages read only): id bigint PK | order_id uuid NOT NULL | actor_id uuid? | actor_role text? | event_type text NOT NULL | from_status text? | to_status text? | note text? | meta jsonb NOT NULL default '{}' | created_at timestamptz NOT NULL default now()
+payment_proofs: id uuid PK default gen_random_uuid() | order_id uuid NOT NULL | uploaded_by uuid NOT NULL | method text NOT NULL (vodafone|etisalat|instapay|wallet) | amount numeric? | reference text? | sender_phone text? | receipt_path text? | receipt_url text? | status text NOT NULL default 'pending' (pending|approved|rejected) | note text? | rejection_reason text? | reviewed_by uuid? | reviewed_at timestamptz? | created_at timestamptz NOT NULL default now()
+payment_settings (single row, id always true): id bool PK default true | holder_name text? | vodafone_number text? | vodafone_name text? | etisalat_number text? | etisalat_name text? | instapay_handle text? | instapay_name text? | cash_enabled bool NOT NULL default true | instructions text? | updated_by uuid? | updated_at timestamptz NOT NULL default now()
+notifications: id uuid PK default gen_random_uuid() | user_id uuid NOT NULL -> auth.users | order_id uuid? | kind text NOT NULL (price_set|price_approved|courier_accepted|on_the_way|delivered|cancelled) | title text NOT NULL | body text? | read_at timestamptz? | created_at timestamptz NOT NULL default now()
+app_settings: key text PK | value jsonb NOT NULL default '{}' | updated_by uuid? | updated_at timestamptz NOT NULL default now(). Live keys: brand {name, whatsapp}, delivery_fee {base, per_km}, tariff {base_fee, per_km, min_fee, free_km, currency:'EGP'}
+customer_favorites: customer_id uuid NOT NULL | courier_id uuid NOT NULL | created_at timestamptz NOT NULL default now() (both form the PK)
+
+4. ORDER STATUS
+Stored: draft, pending_price, awaiting_payment, pending_payment (legacy), pending_transfer, rejected, confirmed, preparing, picked_up (legacy alias of preparing), on_the_way, arrived, delivered, cancelled. Render legacy draft as pending_price and pending_payment as awaiting_payment; never write them.
+Allowed, enforced by a BEFORE UPDATE trigger (anything else raises 42501):
+- customer insert: status forced to pending_price, courier_id/price/total wiped.
+- admin: may set any status and price.
+- customer: awaiting_payment|pending_payment -> confirmed ONLY if payment_method='cash'; -> cancelled from pending_price|awaiting_payment|pending_payment|pending_transfer|rejected|confirmed. Nothing else.
+- courier claim: set courier_id = own id on a 'confirmed' order with courier_id null, with no status change in the same UPDATE. Then one step at a time: confirmed -> preparing -> on_the_way -> arrived -> delivered (picked_up counts as preparing). Couriers never cancel.
+- online payment: awaiting_payment -> submit_payment_proof -> pending_transfer -> admin_approve_proof -> confirmed, or admin_reject_proof -> rejected -> customer resubmits a proof.
+
+5. RPCs (db.rpc(name, params); all jsonb unless noted)
+admin_create_account(p_role text, p_full_name text, p_phone text, p_password text, p_code text?, p_vehicle text?, p_email text?) -> {id, email, role, full_name, phone, code}   [admin only; normalises phone, Arabic error if not 11 digits]
+admin_approve_proof(p_proof_id uuid) -> {payment_proof_id, order_id, proof_status, order_status}
+admin_reject_proof(p_proof_id uuid, p_reason text) -> {payment_proof_id, order_id, proof_status, order_status, rejection_reason}
+admin_ban_courier(p_profile_id uuid, p_banned bool) -> {profile_id, banned, orders_released}
+admin_delete_courier(p_profile_id uuid) -> {profile_id, deleted, orders_released}
+admin_settle_cash(p_order_id uuid) -> {order_id, cash_amount, cash_settled_at, cash_settled_by, already_settled}
+admin_cash_summary() -> {outstanding_amount, outstanding_count, settled_today_amount, settled_today_count, collected_total_amount, currency}
+courier_collect_cash(p_order_id uuid) -> {order_id, cash_amount, cash_collected_at, cash_collected_by, already_collected}
+customer_confirm_price(p_order_id uuid) -> {order_id, status, price, price_agreed_at, payment_method}   [cash -> confirmed, online stays awaiting_payment]
+submit_payment_proof(p_order_id uuid, p_method text, p_amount numeric, p_receipt_path text, p_sender_phone text?) -> {order_id, status:'pending_transfer', payment_proof_id, method, amount, sender_phone}
+pay_cash(p_order_id uuid) -> {order_id, status:'confirmed', method:'cash'}
+courier_email_by_code(p_code text) -> text (email; callable while signed out)
+is_admin() -> bool | is_courier() -> bool | current_role() -> text ('customer' when signed out) | courier_visible(p_profile_id uuid) -> bool | order_step_rank(s text) -> int (confirmed 1, preparing/picked_up 2, on_the_way 3, arrived 4, delivered 5)
+Trigger-only, never call: handle_new_user, guard_order_insert, guard_order_update, log_order_created, log_order_status, notify_order_event, touch_updated_at.
+is_driver() exists but is broken (references a table that does not exist). Do not call it.
+
+6. RLS (one line each; anything not granted is refused)
+profiles: read own row, all rows if admin, and a customer's row for a courier who has an order with them; couriers' rows readable by anyone when active+visible. write: own row or admin; insert only id=auth.uid() AND role='customer'.
+couriers: read own, admin, any courier, plus active+visible rows for everyone. write: admin only.
+courier_availability: read all signed-in. write own row, or admin.
+courier_locations: insert/update/delete only own courier_id (insert also requires that order assigned to them). read own, admin, or the order's customer.
+orders: read own as customer, own as assigned courier, all as admin, plus unclaimed 'confirmed' orders to any courier. insert customer_id=auth.uid() or admin. update same audience as read, then the status trigger applies.
+order_events: read same audience as its order. insert actor_id=auth.uid() and must belong to the order (triggers do this; pages should not).
+payment_proofs: read uploader, admin, or the order's courier. insert uploaded_by=auth.uid() on your own order. update/delete admin only.
+payment_settings: read everyone, including anon. write admin only.
+app_settings: read any signed-in user. write admin only.
+notifications: read user_id=auth.uid() or admin. update own rows only (that is how read_at is set). No insert policy; only the trigger writes.
+customer_favorites: read own as customer, own as courier, admin. write own customer rows.
+
+7. REALTIME (in publication supabase_realtime, all replica identity FULL)
+courier_availability, courier_locations, couriers, notifications, order_events, orders, payment_proofs.
+Not in it: profiles, payment_settings, app_settings, customer_favorites (refetch instead).
+db.channel('x').on('postgres_changes',{event:'*',schema:'public',table:'orders',filter:'customer_id=eq.<uid>'},cb).subscribe(). Always filter; orders needs one channel per audience (customer_id, courier_id, unfiltered for admin).
+
+8. MISTAKES THAT BREAK HERE
+- order_items does not exist. Line items are orders.items (jsonb). A query on order_items fails and looks like "no orders".
+- dropoff_notes EXISTS (text, nullable) on orders. Use it.
+- Exactly one Supabase client per page, created once. Two clients fight over the stored session and sign-in silently does nothing.
+- profiles.phone is nullable and stored as typed. Do not build identity on it; the canonical key is the email prefix.
+- Do not send price, total, status or courier_id on insert; the trigger wipes them.
+- Do not display orders.id; show order_no (WS-####).
+- approved is generated: select it, never write it.
+- Storage: bucket 'receipts' is private. Upload to '<order_id>/<filename>' (a bare filename or the WS number is rejected), max 10 MB, png/jpeg/webp/heic/heif/pdf. Display with createSignedUrl, never a public URL.
+- Arabic copy lives in the DB (notification titles/bodies, RPC error messages). Show the server's message; do not swap in English.
+- The current index.html emailFor() only strips non-digits. It does not handle 00/20/1 prefixes, so a user typing +20... fails to log in. Use wasaliEmail() above.
+
+=== end ===

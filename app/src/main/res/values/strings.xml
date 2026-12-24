@@ -1,0 +1,726 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">وصلي</string>
+
+    <!-- Brand & Header -->
+    <string name="brand_word">وصلي</string>
+    <string name="brand_tagline">توصيل سريع .. لحد باب البيت</string>
+    <string name="entry_tagline">طلبك يوصل في وقته</string>
+    <string name="default_area">القناطر الخيرية</string>
+    <string name="default_scope">توصيل للمناطق اللي حواليها</string>
+    <string name="cd_change_location">غيّر منطقتك من حسابك</string>
+    <string name="cd_notifications">الإشعارات</string>
+    <string name="cd_account">حسابك</string>
+    <string name="notice_no_notifications">مفيش إشعارات جديدة دلوقتي</string>
+
+    <!-- Tracking Card -->
+    <string name="track_title">تتبع الطلب</string>
+    <string name="track_sub_placeholder">—</string>
+    <string name="track_sub_empty">مفيش طلب جاري دلوقتي</string>
+    <string name="track_sub_prefix">حالة الطلب الآن: %1$s</string>
+    <string name="track_btn_view">شوف التتبع</string>
+    <string name="step_ordered">تم الطلب</string>
+    <string name="step_preparing">بيتحضر</string>
+    <string name="step_on_the_way">في الطريق</string>
+    <string name="step_delivered">تم التسليم</string>
+
+    <!-- Order Status Labels -->
+    <string name="status_pending_price">مستني صاحب الشغل يحدد السعر</string>
+    <string name="status_awaiting_payment">مستني دفع سعر التوصيل</string>
+    <string name="status_pending_transfer">مستني تأكيد التحويل</string>
+    <string name="status_confirmed">مندوب في الطريق لاستلام الطلب</string>
+    <string name="status_preparing">الطلب اتحضر</string>
+    <string name="status_on_the_way">المندوب في الطريق إليك</string>
+    <string name="status_arrived">المندوب وصل</string>
+    <string name="status_delivered">تم التسليم</string>
+    <string name="status_cancelled">تم الإلغاء</string>
+    <string name="status_rejected">مرفوض</string>
+
+    <!-- Hero -->
+    <string name="hero_title_part1">عايز إيه </string>
+    <string name="hero_title_part2">النهاردة؟</string>
+    <string name="cd_hero_scooter">سكوتر وصلي — طلبك يوصل في وقته</string>
+
+    <!-- Service Cards -->
+    <string name="service_ride_title">مشاوير</string>
+    <string name="service_ride_desc">مشوارك على حسابنا</string>
+    <string name="service_buy_title">اشتري لي من محل</string>
+    <string name="service_buy_desc">من أي محل تختاره</string>
+    <string name="service_deliver_title">توصيل حاجة موجودة عندك</string>
+    <string name="service_deliver_desc">هنوصلها لحد باب البيت</string>
+
+    <!-- Bottom Tab Bar -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_orders">طلباتي</string>
+    <string name="nav_account">حسابي</string>
+
+    <!-- Pending Page Placeholders -->
+    <string name="pending_page_title">الصفحة جاية في الطريق</string>
+    <string name="pending_page_desc">تم تجهيز الربط مع خادم وصلي. ابعت سورس صفحة «%1$s» لتحويلها بنفس التصميم بالميلي.</string>
+    <string name="action_back_home">العودة للرئيسية</string>
+    <string name="page_name_orders">طلباتي</string>
+    <string name="page_name_account">حسابي</string>
+    <string name="page_name_track">تتبع الطلب</string>
+    <string name="page_name_order_new">طلب جديد</string>
+
+    <!-- Auth Screens -->
+    <string name="auth_login_title">دخول</string>
+    <string name="auth_login_subtitle">أهلاً بعودتك، سجل دخولك\nوتابع طلباتك</string>
+    <string name="auth_signup_title">حساب جديد</string>
+    <string name="auth_signup_subtitle">أنشئ حسابك وتتبع طلباتك\nبسهولة</string>
+    <string name="auth_courier_title">دخول المندوبين</string>
+    <string name="auth_courier_subtitle">أدخل كود المندوب وكلمة المرور\nللدخول إلى حسابك</string>
+
+    <string name="auth_label_name">الاسم</string>
+    <string name="auth_hint_name">اكتب اسمك بالكامل</string>
+    <string name="auth_label_identifier">الإيميل أو رقم الموبايل</string>
+    <string name="auth_hint_identifier">اكتب الإيميل أو رقم الموبايل</string>
+    <string name="auth_label_courier_code">كود المندوب</string>
+    <string name="auth_hint_courier_code">اكتب كود المندوب</string>
+    <string name="auth_label_password">الرقم السري</string>
+    <string name="auth_hint_password">اكتب كلمة المرور</string>
+
+    <string name="auth_btn_login">دخول</string>
+    <string name="auth_btn_signup">اعمل حساب</string>
+    <string name="auth_btn_courier_submit">دخول المندوب</string>
+    <string name="auth_btn_courier">دخول المندوبين</string>
+
+    <string name="auth_no_account">معندكش حساب؟</string>
+    <string name="auth_go_signup">اعمل حساب</string>
+    <string name="auth_have_account">عندك حساب؟ </string>
+    <string name="auth_go_login">ادخل</string>
+    <string name="auth_back_customer">رجوع لدخول العملاء</string>
+
+    <string name="cd_toggle_password">إظهار أو إخفاء كلمة المرور</string>
+    <string name="cd_auth_scooter">سكوتر توصيل وصلي</string>
+
+    <!-- Auth Validation & Errors -->
+    <string name="auth_err_name_required">اكتب اسمك بالكامل</string>
+    <string name="auth_err_identifier_invalid">اكتب إيميل صحيح أو رقم موبايل مصري من 11 رقم</string>
+    <string name="auth_err_code_required">اكتب كود المندوب الأول</string>
+    <string name="auth_err_password_short">كلمة المرور لازم تكون 6 حروف أو أرقام على الأقل</string>
+    <string name="auth_err_password_required">اكتب كلمة المرور</string>
+    <string name="auth_err_invalid_creds">بيانات الدخول غير صحيحة، راجع الرقم وكلمة المرور</string>
+    <string name="auth_err_courier_code_not_found">كود المندوب غير مسجل</string>
+    <string name="auth_err_network">في مشكلة في الاتصال، جرب تاني</string>
+    <string name="auth_err_already_registered">الحساب ده مسجل قبل كده، جرب تسجل دخول</string>
+    <string name="auth_signup_check_confirm">تم إنشاء الحساب بنجاح! سجل دخولك الآن</string>
+    <string name="action_sign_out">تسجيل الخروج</string>
+
+    <!-- New Order Screen (exact strings from wasali-order HTML) -->
+    <string name="order_title_deliver">طلب جديد</string>
+    <string name="order_title_buy">اشتري لي من محل</string>
+    <string name="order_title_ride">مشاوير</string>
+    <string name="order_chip_default_scope">توصيل داخل المدينة</string>
+    <string name="cd_back">رجوع</string>
+
+    <string name="order_tab_deliver">توصيل حاجة</string>
+    <string name="order_tab_buy">اشتري لي من محل</string>
+    <string name="order_tab_ride">مشاوير</string>
+
+    <!-- Section Headings -->
+    <string name="order_sec_pickup_default">أنا فين؟</string>
+    <string name="order_sec_pickup_ride">هتركب منين؟</string>
+    <string name="order_sec_what_default">عايز إيه؟</string>
+    <string name="order_sec_what_ride">تفاصيل المشوار</string>
+    <string name="order_sec_dropoff_default">توصّل فين؟</string>
+    <string name="order_sec_dropoff_ride">رايح فين؟</string>
+
+    <!-- Field Labels -->
+    <string name="order_lbl_pickup_default">مكانك أو عنوان الاستلام</string>
+    <string name="order_lbl_pickup_ride">مكان الركوب</string>
+    <string name="order_lbl_landmark">علامة مميزة</string>
+    <string name="order_lbl_place_phone">تليفون المكان (اختياري)</string>
+    <string name="order_lbl_item_deliver">الحاجة اللي تتجاب أو تتوصّل</string>
+    <string name="order_lbl_item_buy">اشتري إيه؟</string>
+    <string name="order_lbl_item_ride">المشوار</string>
+    <string name="order_lbl_notes">ملاحظات (اختياري)</string>
+    <string name="order_lbl_dropoff_default">عنوان التسليم</string>
+    <string name="order_lbl_dropoff_ride">مكان النزول</string>
+    <string name="order_lbl_phone_deliver">رقم الموبايل اللي المندوب هيكلمه</string>
+    <string name="order_lbl_phone_ride">رقم موبايل المستلم</string>
+    <string name="order_lbl_payment">طريقة الدفع</string>
+
+    <!-- Field Placeholders -->
+    <string name="order_ph_pickup_default">اكتب مكانك بالتفصيل...</string>
+    <string name="order_ph_pickup_ride">اكتب مكان الركوب بالتفصيل...</string>
+    <string name="order_ph_landmark_pickup_default">مثال: جنب صيدلية 19011...</string>
+    <string name="order_ph_landmark_pickup_ride">مثال: قدام صيدلية 19011...</string>
+    <string name="order_ph_landmark_dropoff">مثال: العمارة اللي جنب المسجد...</string>
+    <string name="order_ph_phone">01xxxxxxxxx</string>
+    <string name="order_ph_item_deliver">شنطة ملابس / أكل / روشتة / ورق</string>
+    <string name="order_ph_item_buy">أكل من السوبر ماركت / دوا من الصيدلية</string>
+    <string name="order_ph_item_ride">رايح الشغل / رايح المستشفى</string>
+    <string name="order_ph_notes">أي تفاصيل إضافية تساعدنا...</string>
+    <string name="order_ph_dropoff_default">اكتب عنوان التسليم بالتفصيل...</string>
+    <string name="order_ph_dropoff_ride">اكتب مكان النزول بالتفصيل...</string>
+
+    <!-- Special Warning on Buy Tab -->
+    <string name="order_buy_special_note">الحاجة اللي مش بترجع زي الأكل والدوا لازم تدفع أونلاين الأول، والحاجة اللي ترجع للمحل ينفع كاش للمندوب.</string>
+
+    <!-- Auto Location Pill & Button -->
+    <string name="order_loc_btn">حدد مكانك على الخريطة</string>
+    <string name="order_loc_detecting">بنحدد مكانك…</string>
+    <string name="order_loc_detected">اتحدد مكانك تلقائيًا</string>
+    <string name="order_loc_weak">دقة ضعيفة ±%1$s م — حدد مكانك من الخريطة</string>
+    <string name="order_loc_need_perm">محتاج تسمح بالوصول للموقع</string>
+    <string name="order_loc_failed">مقدرناش نحدد مكانك تلقائيًا — حدده على الخريطة</string>
+
+    <!-- Payment Options (2 only, exact JS PAY config) -->
+    <string name="order_pay_online_title_default">اتصالات كاش</string>
+    <string name="order_pay_online_desc_default">ادفع أونلاين</string>
+    <string name="order_pay_cash_title_default">كاش عند التسليم</string>
+    <string name="order_pay_cash_desc_default">تدفع للكابتن عند الاستلام</string>
+
+    <string name="order_pay_online_title_buy">أدفع أونلاين الأول</string>
+    <string name="order_pay_online_desc_buy">بنستلم التحويل قبل ما نشتري</string>
+    <string name="order_pay_cash_title_buy">أدفع كاش للمندوب</string>
+    <string name="order_pay_cash_desc_buy">بتدفع لما تستلم الحاجة</string>
+
+    <!-- Terms, CTA & Note -->
+    <string name="order_terms_text">السعر بيتفق عليه معاك قبل ما المندوب يتحرك، وتقدر تلغي الطلب قبل الاستلام من صفحة التتبع.</string>
+    <string name="order_submit_btn">ابعت الطلب</string>
+    <string name="order_submit_note">هنكلمك نأكد الطلب والسعر قبل ما نتحرك</string>
+    <string name="order_sending">بنبعت طلبك…</string>
+
+    <!-- Validation & Submission Messages -->
+    <string name="order_err_missing_fields">اكمل الأول: %1$s</string>
+    <string name="order_err_pin_required">حدد مكان الاستلام على الخريطة الأول</string>
+    <string name="order_err_phone_invalid">رقم الموبايل لازم يبدأ بـ 01 ويكون ١١ رقم</string>
+    <string name="order_err_submit_prefix">مقدرناش نسجل الطلب — %1$s</string>
+    <string name="order_err_session_old">الجلسة قديمة، سجّل خروج وادخل تاني</string>
+    <string name="order_err_duplicate">الطلب اتسجل خلاص، افتح «طلباتي»</string>
+    <string name="order_err_status_changed">الطلب حالته اتغيرت، جرب تحدّث الصفحة</string>
+    <string name="order_err_generic">حصلت مشكلة، جرب تاني</string>
+    <string name="order_success_toast">تم استلام طلبك رقم %1$s — صاحب الشغل هيحدد سعر التوصيل ويبعتهولك</string>
+
+    <!-- Map Picker Dialog -->
+    <string name="map_title">أكّد مكان الاستلام على الخريطة</string>
+    <string name="map_search_hint">اكتب عنوانك أو اسم المكان</string>
+    <string name="map_btn_me">استخدم موقعي الحالي</string>
+    <string name="map_hint">حرّك الدبوس أو دوس على الخريطة لحد ما المكان يبقى صح.</string>
+    <string name="map_addr_placeholder">حدد مكانك على الخريطة</string>
+    <string name="map_addr_loading">بنحدد العنوان…</string>
+    <string name="map_acc_text">دقة الموقع ±%1$s م</string>
+    <string name="map_btn_ok">الموقع صح</string>
+    <string name="map_btn_cancel">إلغاء</string>
+    <string name="map_search_empty">ملقيناش نتائج — جرب اسم منطقة أو شارع تاني</string>
+    <string name="map_search_loading">بندور…</string>
+    <string name="map_weak_acc_confirm">دقة موقعك ضعيفة (±%1$s م). متأكد إن الدبوس في مكانك الصح؟</string>
+    <string name="map_confirm_yes">أيوة، متأكد</string>
+    <string name="map_confirm_fix">هظبطه</string>
+    <string name="cd_map_zoom_in">تكبير الخريطة</string>
+    <string name="cd_map_zoom_out">تصغير الخريطة</string>
+    <string name="cd_map_pin">دبوس تحديد المكان</string>
+
+    <!-- Pay Pending Screen -->
+    <string name="page_name_pay">الدفع</string>
+
+    <!-- My Orders Screen (exact strings from wasali-orders HTML) -->
+    <string name="orders_title">طلباتي</string>
+    <string name="orders_sub">تابع طلبك الحالي وكل اللي طلبته قبل كده</string>
+    <string name="orders_empty_title">مفيش طلب جاري دلوقتي</string>
+    <string name="orders_empty_sub">اعمل طلب جديد وهو هيظهر هنا بكل خطواته.</string>
+    <string name="orders_empty_cta">اطلب دلوقتي</string>
+    <string name="orders_price_pending">السعر لسه</string>
+    <string name="orders_method_pending">لسه ما اتحددتش</string>
+    <string name="orders_method_cash">كاش عند التسليم</string>
+    <string name="orders_method_etisalat">اتصالات كاش</string>
+    <string name="orders_method_vodafone">فودافون كاش</string>
+    <string name="orders_method_instapay">انستاباي</string>
+    <string name="orders_pin_pickup">الاستلام</string>
+    <string name="orders_pin_courier">المندوب الآن</string>
+    <string name="orders_pin_home">البيت</string>
+    <string name="orders_btn_view_track">شوف التتبع</string>
+    <string name="orders_when_today">النهاردة</string>
+    <string name="orders_btn_agree_price">موافق على السعر</string>
+    <string name="orders_btn_cancel">إلغاء الطلب</string>
+    <string name="orders_btn_wait_price">مستني صاحب الشغل يحط سعر التوصيل</string>
+    <string name="orders_btn_confirm_cash">أكد الدفع كاش</string>
+    <string name="orders_btn_complete_pay">أكمل الدفع</string>
+    <string name="orders_btn_wait_transfer">مستني تأكيد التحويل</string>
+    <string name="orders_btn_see_status">شوف حالة الطلب</string>
+    <string name="orders_btn_track">تتبع الطلب</string>
+    <string name="orders_toast_cash_agreed">تمام، هتدفع كاش للمندوب عند التسليم</string>
+    <string name="orders_toast_cancelled">تم إلغاء الطلب</string>
+    <string name="orders_toast_see_all">دي كل الطلبات المحفوظة لحد دلوقتي، وأي طلب جديد هيظهر هنا</string>
+    <string name="orders_finished_header">طلبات خلصت</string>
+    <string name="orders_see_all">عرض الكل</string>
+    <string name="orders_finished_empty">مفيش طلبات منتهية لسه</string>
+    <string name="orders_badge_done">تم التوصيل ✓</string>
+    <string name="orders_badge_cancelled">ملغي ✗</string>
+    <string name="orders_badge_rejected">مرفوض ✗</string>
+    <string name="orders_promo_title">عايز تطلب حاجة؟</string>
+    <string name="orders_promo_sub">هتوصلها لك لحد باب البيت</string>
+    <string name="orders_promo_cta">طلب جديد</string>
+
+    <!-- Track Order Screen (exact strings from wasali-track HTML) -->
+    <string name="track_page_title">تفاصيل الطلب</string>
+    <string name="track_pick_title">اختار الطلب اللي عايز تتبعه</string>
+    <string name="track_no_live_title">مفيش طلب تتتبعه دلوقتي</string>
+    <string name="track_no_live_desc">مفيش طلب مفتوح على حسابك دلوقتي. اعمل طلب جديد وهو هيتتبع من هنا.</string>
+    <string name="track_not_found_title">الطلب مش موجود</string>
+    <string name="track_not_found_desc">مفيش طلب بالرقم ده في حسابك. جرّب تفتحه من «طلباتي».</string>
+    <string name="track_go_orders">روح لطلباتي</string>
+    <string name="track_new_order">اطلب حاجة جديدة</string>
+    <string name="track_back_orders_link">طلباتي</string>
+    <string name="track_head_eta_default">الوصول المتوقع يتحدث مع موقع المندوب</string>
+    <string name="track_approved_ok">معتمد</string>
+    <string name="track_approved_wait">مستني الموافقة</string>
+    <string name="track_rejected_title">الطلب مرفوض</string>
+    <string name="track_rejected_no_reason">من غير سبب مسجل</string>
+    <string name="track_rejected_retry">ارفع صورة تانية</string>
+    <string name="track_open_map">عرض الخريطة</string>
+    <string name="track_no_pin">الموقع مش متسجل على الطلب — العنوان مكتوب تحت</string>
+    <string name="track_locate_me">موقعي</string>
+    <string name="track_route_gmaps">المسار في جوجل مابس</string>
+    <string name="track_eta_waiting">في انتظار موقع المندوب على الخريطة</string>
+    <string name="track_eta_calculating">بنحسب الوقت المتبقي…</string>
+    <string name="track_eta_no_drop">نقطة التسليم مش متسجلة — مفيش مسافة نحسبها</string>
+    <string name="track_note_no_drop">نقطة التسليم مش متسجلة على الطلب — الخريطة بتعرض الاستلام بس، ومفيش مسافة نحسبها</string>
+    <string name="track_note_no_pickup">نقطة الاستلام مش متسجلة على الطلب — الخريطة بتعرض التسليم بس</string>
+    <string name="track_pin_pickup">الاستلام</string>
+    <string name="track_pin_drop">التسليم</string>
+    <string name="track_pin_agent">المندوب</string>
+    <string name="track_card_courier">المندوب</string>
+    <string name="track_courier_none">مفيش مندوب لسه</string>
+    <string name="track_courier_wait_veh">هنبلغك أول ما مندوب يستلم</string>
+    <string name="track_courier_veh">مندوب توصيل</string>
+    <string name="track_btn_call">اتصل بالمندوب</string>
+    <string name="track_btn_chat">مراسلة</string>
+    <string name="track_order_no_prefix">رقم الطلب</string>
+    <string name="track_card_price">سعر التوصيل</string>
+    <string name="track_currency_egp">ج.م</string>
+    <string name="track_btn_agree">موافق على السعر</string>
+    <string name="track_btn_agreed">تم تأكيد السعر</string>
+    <string name="track_btn_cancel">إلغاء الطلب</string>
+    <string name="track_btn_cancelled">تم إلغاء الطلب</string>
+    <string name="track_cancel_confirm_q">متأكد إنك عايز تلغي الطلب؟</string>
+    <string name="track_cancel_confirm_yes">أيوه، الغي الطلب</string>
+    <string name="track_cancel_confirm_no">لأ، كمّل</string>
+    <string name="track_card_summary">ملخص الطلب</string>
+    <string name="track_sum_from">الاستلام</string>
+    <string name="track_sum_to">التسليم</string>
+    <string name="track_sum_phone">رقم المستلم</string>
+    <string name="track_type_buy">شراء من محل</string>
+    <string name="track_banner_cancelled_now">حالة الطلب الآن: تم إلغاء الطلب</string>
+    <string name="track_banner_cancelled">حالة الطلب الآن: ملغي</string>
+    <string name="track_banner_rejected">حالة الطلب الآن: مرفوض</string>
+    <string name="track_banner_state">حالة الطلب الآن: %1$s</string>
+    <string name="track_courier_rating_fmt">★ %1$s (%2$s تقييم)</string>
+    <string name="track_distance_label">المسافة المتبقية: %1$s</string>
+    <string name="track_toast_agree_online">تم تسجيل موافقتك على السعر — كمّل الدفع</string>
+    <string name="track_toast_agree_cash">تم تأكيد سعر التوصيل، المندوب مكمل ناحيتك</string>
+    <string name="track_toast_cancelled">تم إلغاء الطلب، ولو ده حصل بالغلط كلمنا على واتساب</string>
+    <string name="track_toast_locating">بندور على موقعك...</string>
+    <string name="track_toast_loc_found">دي حتة موقعك على الخريطة</string>
+    <string name="track_toast_loc_denied">مقدرناش نحدد موقعك، فعّل الوصول للموقع من الجهاز</string>
+
+    <!-- Mutation & RPC Errors (matching HTML contract) -->
+    <string name="err_not_your_order">الطلب ده مش بتاعك</string>
+    <string name="err_price_not_set">السعر لسه متحددش</string>
+    <string name="err_not_waiting_confirm">الطلب مش مستني موافقتك دلوقتي</string>
+    <string name="err_not_waiting_payment">الطلب مش مستني دفع دلوقتي — حالته اتغيرت</string>
+    <string name="err_cannot_cancel">مبقاش ينفع تلغي الطلب، المندوب اتحرك خلاص</string>
+    <string name="err_not_approved_yet">الطلب لسه مستني موافقة صاحب الشغل</string>
+
+    <!-- Full Empty Orders State (zero orders) -->
+    <string name="orders_empty_full_title">مفيش طلبات لسه</string>
+    <string name="orders_empty_full_sub">أول طلب ليك هيظهر هنا، وهنمشي معاك خطوة بخطوة لحد ما يوصل</string>
+    <string name="orders_empty_full_cta">اطلب أول طلب</string>
+
+    <!-- Account Screen (exact strings from wasali-account HTML) -->
+    <string name="acc_title">حسابي</string>
+    <string name="acc_sub_default">إدارة بياناتك وعناوينك وطلباتك في مكان واحد</string>
+    <string name="acc_sub_welcome">أهلاً %1$s، دي صفحتك</string>
+    <string name="acc_name_fallback">حسابك</string>
+    <string name="acc_phone_missing">مفيش رقم محفوظ</string>
+    <string name="acc_edit_btn">تعديل البيانات</string>
+    <string name="acc_whatsapp_btn">كلمنا واتساب</string>
+    <string name="acc_logout_btn">تسجيل الخروج</string>
+    <string name="acc_addresses_title">عناويني</string>
+    <string name="acc_add_address_btn">ضيف عنوان</string>
+    <string name="acc_addresses_empty">مفيش عناوين محفوظة لسه، ضيف عنوانك الأول.</string>
+    <string name="acc_row_orders_title">طلباتي</string>
+    <string name="acc_row_orders_sub">تابع طلباتك الحالية والقديمة</string>
+    <string name="acc_row_help_title">المساعدة والأسئلة الشائعة</string>
+    <string name="acc_row_help_sub">أي سؤال، إحنا هنا</string>
+
+    <!-- Account Modals & Validation -->
+    <string name="acc_mdl_edit_title">تعديل البيانات</string>
+    <string name="acc_mdl_add_addr_title">ضيف عنوان</string>
+    <string name="acc_mdl_logout_title">تسجيل الخروج</string>
+    <string name="acc_mdl_logout_desc">متأكد إنك عايز تسجّل خروج؟ هتحتاج تدخل تاني عشان تشوف طلباتك وعناوينك.</string>
+    <string name="acc_lbl_name">الاسم</string>
+    <string name="acc_ph_name">اكتب اسمك</string>
+    <string name="acc_lbl_phone">رقم الموبايل</string>
+    <string name="acc_lbl_place">المنطقة</string>
+    <string name="acc_ph_place">المنطقة</string>
+    <string name="acc_lbl_addr_name">اسم العنوان</string>
+    <string name="acc_ph_addr_name">البيت، الشغل، محل...</string>
+    <string name="acc_lbl_addr_details">تفاصيل العنوان</string>
+    <string name="acc_ph_addr_details">الشارع، العلامة المميزة، رقم العمارة</string>
+    <string name="acc_btn_save">حفظ</string>
+    <string name="acc_btn_cancel">إلغاء</string>
+    <string name="acc_btn_logout_confirm">سجّل الخروج</string>
+    <string name="acc_err_name_short">اكتب اسمك كامل، ٣ حروف على الأقل</string>
+    <string name="acc_err_addr_label_short">اكتب اسم للعنوان، زي البيت أو الشغل</string>
+    <string name="acc_err_addr_details_short">اكتب تفاصيل العنوان، الشارع والعلامة المميزة</string>
+    <string name="acc_toast_saved">تم حفظ بياناتك</string>
+    <string name="acc_toast_addr_added">تم إضافة العنوان</string>
+    <string name="acc_toast_logged_out">تم تسجيل الخروج</string>
+    <string name="cd_verified_account">حساب موثّق</string>
+    <string name="cd_close_modal">إغلاق</string>
+
+    <!-- Branded Loading Screen -->
+    <string name="loading_tagline">توصيل سريع • لباب بيتك</string>
+    <string name="loading_title_lead">لحظة…</string>
+    <string name="loading_title_tail">بنجيب بياناتك</string>
+    <string name="loading_badge_promise">طلبك يوصل في وقته</string>
+
+    <!-- Payment Screen (exact strings from wasali-pay HTML) -->
+    <string name="pay_title">الدفع</string>
+    <string name="pay_sub_online">ادفع سعر التوصيل عشان المندوب يتحرك</string>
+    <string name="pay_sub_cash">هتدفع كاش عند التسليم</string>
+    <string name="pay_chip_reading">بنقرا الطلب…</string>
+    <string name="pay_chip_fmt">طلب رقم %1$s • %2$s</string>
+
+    <string name="pay_missing_title">الطلب مش موجود</string>
+    <string name="pay_missing_desc">مفيش طلب بالرقم ده في حسابك — يمكن اللينك قديم أو الطلب اتشال، فمفيش حاجة تدفعها.</string>
+    <string name="pay_missing_cta">روح لطلباتي</string>
+
+    <string name="pay_banner_title">الطلب اتوافق عليه</string>
+    <string name="pay_banner_sub">تمام، طلبك جاهز للدفع دلوقتي</string>
+    <string name="pay_banner_price_lbl">سعر التوصيل</string>
+    <string name="pay_route_online">ادفع أونلاين</string>
+    <string name="pay_route_cash">ادفع كاش</string>
+
+    <string name="pay_cash_title">الدفع كاش عند التسليم</string>
+    <string name="pay_cash_desc">ادفع للمندوب كاش لما يوصلك الطلب</string>
+    <string name="pay_cash_amt_fmt">هتدفع %1$s ج.م كاش للمندوب عند التسليم</string>
+    <string name="pay_cash_waiting_price">صاحب الشغل لسه بيحدد سعر التوصيل</string>
+    <string name="pay_cash_confirm_btn">أيوه، هدفع كاش عند التسليم</string>
+    <string name="pay_cash_switch_online">هدفع أونلاين بدل كده</string>
+    <string name="pay_cash_step1_t">جهّز المبلغ</string>
+    <string name="pay_cash_step1_s">كاش عند التسليم</string>
+    <string name="pay_cash_step2_t">المندوب يوصلك</string>
+    <string name="pay_cash_step2_s">لحد باب البيت</string>
+    <string name="pay_cash_step3_t">ادفع واستلم</string>
+    <string name="pay_cash_step3_s">وخلصت على كده</string>
+    <string name="pay_cash_tip_t">من فضلك جهّز المبلغ قبل وصول المندوب</string>
+    <string name="pay_cash_tip_s">عشان التوصيل يتم بشكل أسرع</string>
+
+    <string name="pay_agree_btn_pay">موافق على السعر</string>
+    <string name="pay_agree_btn_continue">موافق على السعر — كمّل الدفع</string>
+    <string name="pay_choose_method">اختار طريقة الدفع</string>
+    <string name="pay_tab_etisalat">اتصالات كاش</string>
+    <string name="pay_tab_vodafone">فودافون كاش</string>
+    <string name="pay_tab_instapay">انستاباي</string>
+
+    <string name="pay_wallet_card_title">حوّل على الرقم ده</string>
+    <string name="pay_wallet_prefix_etisalat">محفظة اتصالات كاش</string>
+    <string name="pay_wallet_prefix_vodafone">محفظة فودافون كاش</string>
+    <string name="pay_wallet_prefix_instapay">انستاباي</string>
+    <string name="pay_wallet_holder_fmt">%1$s - باسم %2$s</string>
+    <string name="pay_wallet_num_lbl">رقم المحفظة</string>
+    <string name="pay_wallet_handle_lbl">حساب انستاباي</string>
+    <string name="pay_copy_num">نسخ الرقم</string>
+    <string name="pay_copy_btn">نسخ</string>
+    <string name="pay_num_missing">رقم المحفظة ده مش متاح دلوقتي، اختار طريقة تانية</string>
+    <string name="pay_amount_lbl">المبلغ اللي هتحوّله</string>
+    <string name="pay_step1">حوّل المبلغ</string>
+    <string name="pay_step2">خد سكرين شوت</string>
+    <string name="pay_step3">ارفعه هنا</string>
+
+    <string name="pay_upload_card_title">ارفع سكرين شوت التحويل</string>
+    <string name="pay_upload_formats">PNG أو JPG - بحد أقصى ٥ ميجا</string>
+    <string name="pay_upload_pick">اختيار صورة</string>
+    <string name="pay_upload_waiting_badge">مستني تأكيد التحويل</string>
+    <string name="pay_upload_review_hint">هنراجع الصورة خلال دقايق</string>
+    <string name="cd_delete_screenshot">حذف الصورة</string>
+
+    <string name="pay_note_courier">المندوب هيتحرك بعد تأكيد التحويل - مش هيبدأ غير كده</string>
+    <string name="pay_sender_label">الرقم اللي حوّلت منه</string>
+    <string name="pay_sender_hint">01xxxxxxxxx</string>
+    <string name="pay_send_btn">بعث التحويل</string>
+    <string name="pay_sending_btn">بنبعت التحويل…</string>
+    <string name="pay_why_pick">ارفع سكرين شوت التحويل الأول عشان تقدر تبعت</string>
+    <string name="pay_why_ready">تم اختيار الصورة — ابعت التحويل</string>
+    <string name="pay_cash_link">ادفع كاش عند التسليم بدل كده</string>
+
+    <!-- Pay States & Toasts -->
+    <string name="pay_state_no_price">صاحب الشغل لسه بيحدد سعر التوصيل — الصفحة هتتحدث لوحدها أول ما يوصل.</string>
+    <string name="pay_state_agree">السعر جاهز. وافق عليه الأول عشان تدفع.</string>
+    <string name="pay_state_waiting">التحويل بتاعك مستني تأكيد صاحب الشغل — مش محتاج تدفع تاني.</string>
+    <string name="pay_state_rejected">التحويل اترفض — ارفع صورة تانية.</string>
+    <string name="pay_state_done">الطلب متأكد خلاص، الدفع خلص.</string>
+    <string name="pay_state_cancelled">الطلب ملغي — مفيش دفع.</string>
+    <string name="pay_state_cash_done_amt">الطلب متأكد — هتدفع %1$s ج.م كاش للمندوب عند التسليم.</string>
+    <string name="pay_state_cash_done_no_amt">الطلب متأكد — الدفع كاش عند التسليم، وصاحب الشغل هيبعت المبلغ مع المندوب.</string>
+    <string name="pay_rejected_prefix">الطلب مرفوض — %1$s</string>
+
+    <string name="pay_toast_copied_num">الرقم اتنسخ</string>
+    <string name="pay_toast_copied_amt">المبلغ اتنسخ</string>
+    <string name="pay_toast_bad_type">الصورة لازم تكون PNG أو JPG</string>
+    <string name="pay_toast_too_big">الصورة أكبر من ٥ ميجا، صغّرها وحاول تاني</string>
+    <string name="pay_toast_pick_first">ارفع سكرين شوت التحويل الأول</string>
+    <string name="pay_toast_sender_invalid">اكتب رقم الموبايل اللي حوّلت منه صح (٠١…)</string>
+    <string name="pay_toast_transfer_sent">استلمنا التحويل، مستني تأكيد صاحب الشغل</string>
+    <string name="pay_toast_transfer_failed">مقدرناش نسجل التحويل — %1$s</string>
+    <string name="pay_toast_cash_ok">تمام، هتدفع كاش للمندوب عند التسليم</string>
+    <string name="pay_toast_cash_failed">مش قادرين نأكد الطلب — %1$s</string>
+    <string name="pay_toast_price_agreed_done">تم تأكيد السعر — الدفع خلص</string>
+    <string name="pay_toast_price_agreed">تم تسجيل موافقتك على السعر</string>
+    <string name="pay_toast_price_agree_failed">مقدرناش نسجل الموافقة، جرب تاني</string>
+
+    <!-- Courier / Driver Portal (exact strings from wasali-driver HTML + design layout) -->
+    <string name="drv_role_subtitle">مندوب توصيل</string>
+    <string name="drv_title">طلبات المندوب</string>
+    <string name="drv_hello_fmt">أهلاً %1$s، عندك طلبك الحالي وطلبات جديدة قريبة منك</string>
+    <string name="drv_hello_fallback">أهلاً بك، عندك طلبك الحالي وطلبات جديدة قريبة منك</string>
+    <string name="drv_avail_on_title">متاح لاستقبال الطلبات</string>
+    <string name="drv_avail_on_sub">استقبل طلبات جديدة</string>
+    <string name="drv_avail_off_title">مش متاح دلوقتي</string>
+    <string name="drv_avail_off_sub">لما تفتح، الطلبات هتوصل لك</string>
+    <string name="drv_toast_avail_on">انت متاح دلوقتي، الطلبات هتوصلك</string>
+    <string name="drv_toast_avail_off">قفلت الاستقبال مؤقتًا</string>
+    <string name="drv_toast_bell_note">عندك إشعار جديد</string>
+
+    <string name="drv_stat_done_lbl">طلبات خلصتها</string>
+    <string name="drv_stat_done_fmt">%1$s طلب</string>
+    <string name="drv_stat_earn_lbl">أرباح اليوم</string>
+    <string name="drv_stat_cash_lbl">كاش للتسليم</string>
+    <string name="drv_currency_egp">ج.م</string>
+
+    <string name="drv_current_title">الطلب الحالي</string>
+    <string name="drv_order_num_lbl">طلب رقم</string>
+    <string name="drv_current_empty">مفيش طلب شغال عليه دلوقتي — اقبل طلب من «طلبات واردة»</string>
+    <string name="drv_current_empty_cta">شوف الطلبات الواردة</string>
+    <string name="drv_kind_deliver">توصيل</string>
+    <string name="drv_kind_buy">شراء</string>
+    <string name="drv_kind_buy_full">شراء من محل</string>
+    <string name="drv_kind_ride">مشاوير</string>
+    <string name="drv_state_confirmed">متاح لك، اتحرك للاستلام</string>
+    <string name="drv_state_preparing">الطلب اتحضر</string>
+    <string name="drv_state_on_the_way">في الطريق للعميل</string>
+    <string name="drv_state_arrived">وصلت للعميل</string>
+    <string name="drv_state_delivered">تم التسليم</string>
+
+    <string name="drv_pin_you">أنت</string>
+    <string name="drv_lbl_pickup">الاستلام</string>
+    <string name="drv_lbl_dropoff">التسليم</string>
+    <string name="drv_lbl_phone">رقم العميل</string>
+    <string name="drv_lbl_amount">المبلغ</string>
+    <string name="drv_open_btn">فتح</string>
+    <string name="drv_call_short">اتصال</string>
+    <string name="drv_call_customer">اتصل بالعميل</string>
+    <string name="drv_call_shop">اتصل بالمحل</string>
+    <string name="drv_open_pickup_map">افتح مكان الاستلام</string>
+
+    <string name="drv_step_preparing">اتحضر</string>
+    <string name="drv_step_on_the_way">في الطريق</string>
+    <string name="drv_step_arrived">وصل</string>
+    <string name="drv_step_delivered">تم التسليم</string>
+
+    <string name="drv_toast_step_preparing">اتحضر — العميل شايف إن الطلب اتجهز</string>
+    <string name="drv_toast_step_on_the_way">في الطريق — العميل شايف إنك جاي</string>
+    <string name="drv_toast_step_arrived">وصل — العميل شايف إنك عند الباب</string>
+    <string name="drv_toast_step_delivered">تم التسليم، شكرًا تعبك</string>
+    <string name="drv_toast_step_failed">مقدرناش نسجل الخطوة — %1$s</string>
+
+    <string name="drv_share_on_title">موقعك بيتبعت للعميل</string>
+    <string name="drv_share_on_sub">العميل شايفك على الخريطة دلوقتي</string>
+    <string name="drv_share_off_title">مشاركة الموقع مقفلة</string>
+    <string name="drv_share_off_sub">افتحها عشان العميل يشوف مكانك</string>
+    <string name="drv_share_hint">تقدر تقفلها في أي وقت</string>
+    <string name="drv_toast_share_on">العميل هيشوف موقعك</string>
+    <string name="drv_toast_share_off">العميل مش هيشوف موقعك دلوقتي</string>
+    <string name="drv_toast_loc_perm_denied">مقدرناش نقرا موقعك — اسمح بالوصول للموقع</string>
+    <string name="drv_toast_loc_rls_off">مشاركة الموقع مش مفعّلة على السيرفر</string>
+    <string name="drv_toast_loc_push_failed">مقدرناش نبعت موقعك — جرب تاني</string>
+    <string name="drv_toast_order_copied">رقم الطلب اتنسخ</string>
+
+    <string name="drv_incoming_title">طلبات واردة</string>
+    <string name="drv_incoming_badge_new">جديدة</string>
+    <string name="drv_incoming_empty_title">مفيش طلبات جديدة دلوقتي</string>
+    <string name="drv_incoming_empty_sub">هنعلمك أول ما يوصل طلب جديد قريب منك</string>
+    <string name="drv_incoming_from_prefix">من:</string>
+    <string name="drv_incoming_to_prefix">إلى:</string>
+    <string name="drv_incoming_price_fmt">سعر التوصيل %1$s ج.م</string>
+    <string name="drv_incoming_appr_ok">معتمد — اشتغل فيه</string>
+    <string name="drv_incoming_appr_wait">مستني الموافقة</string>
+    <string name="drv_incoming_accept_btn">اقبل الطلب</string>
+    <string name="drv_toast_accepted">قبلت الطلب، يلا نبدأ</string>
+    <string name="drv_toast_accept_failed">مقدرناش نقبل الطلب — %1$s</string>
+
+    <string name="drv_done_title">خلصتها</string>
+    <string name="drv_done_empty_title">لسه مفيش طلبات مخلصة النهاردة</string>
+    <string name="drv_done_empty_sub">طلباتك المخلصة هتظهر هنا بعد التسليم</string>
+    <string name="drv_done_badge">تم التسليم ✓</string>
+
+    <string name="drv_nav_orders">طلباتي</string>
+    <string name="drv_nav_current">الحالي</string>
+    <string name="drv_nav_earnings">الأرباح</string>
+    <string name="drv_nav_account">حسابي</string>
+
+    <string name="drv_earnings_title">ملخص الأرباح</string>
+    <string name="drv_earnings_sub">متابعة أرباحك والطلبات المخلصة من واقع السجل الفعلي</string>
+    <string name="drv_earnings_total_done">إجمالي التوصيلات المخلصة</string>
+    <string name="drv_earnings_history_title">سجل الطلبات المخلصة</string>
+
+    <string name="drv_acc_title">حسابي</string>
+    <string name="drv_acc_back">رجوع للطلبات</string>
+    <string name="drv_acc_lbl_name">الاسم</string>
+    <string name="drv_acc_lbl_phone">الموبايل</string>
+    <string name="drv_acc_lbl_code">كود المندوب</string>
+    <string name="drv_acc_lbl_status">حالة الحساب</string>
+    <string name="drv_acc_status_open">مفتوح</string>
+    <string name="drv_acc_status_suspended">موقوف</string>
+    <string name="drv_acc_lbl_receive">استقبال الطلبات</string>
+    <string name="drv_acc_toggle_btn">تبديل</string>
+    <string name="drv_acc_hint">الكود ده هو اللي بتدخل بيه على صفحة المندوب، لو نسيته كلّم الإدارة.</string>
+    <string name="drv_acc_sign_out">تسجيل الخروج</string>
+    <string name="drv_detail_title">تفاصيل الطلب</string>
+    <string name="drv_detail_close">إغلاق</string>
+
+    <!-- Admin Portal (matching wasali-admin HTML contract + reference layout) -->
+    <string name="adm_title">لوحة صاحب الشغل</string>
+    <string name="adm_subtitle">إدارة الطلبات والمدفوعات والمندوبين</string>
+    <string name="adm_role_label">صاحب الشغل</string>
+    <string name="adm_hello_fmt">أهلاً، %1$s</string>
+    <string name="adm_hello_sub">دي ملخص شغلك النهاردة</string>
+
+    <string name="adm_stat_orders_lbl">طلبات النهاردة</string>
+    <string name="adm_stat_orders_val_fmt">%1$s طلب</string>
+    <string name="adm_stat_orders_empty">مفيش طلبات النهاردة</string>
+    <string name="adm_stat_orders_need_fmt">%1$s محتاج سعر</string>
+    <string name="adm_stat_orders_priced">كلها متسعّرة</string>
+
+    <string name="adm_stat_money_lbl">فلوس متأكدة النهاردة</string>
+    <string name="adm_stat_money_pending_fmt">%1$s تحويل مستني تأكيد</string>
+    <string name="adm_stat_money_paid_fmt">%1$s طلب مدفوع</string>
+    <string name="adm_stat_money_empty">مفيش مدفوعات لسه</string>
+
+    <string name="adm_stat_cash_lbl">كاش مع المندوبين</string>
+    <string name="adm_stat_cash_count_fmt">%1$s طلب مع المندوب</string>
+    <string name="adm_stat_cash_empty">مفيش كاش لسه</string>
+
+    <string name="adm_sec_new_orders">طلبات جديدة</string>
+    <string name="adm_sec_payments">المدفوعات</string>
+    <string name="adm_sec_payments_long">مدفوعات في انتظار التأكيد</string>
+    <string name="adm_sec_quick">إدارة سريعة</string>
+    <string name="adm_see_all">عرض الكل</string>
+    <string name="adm_badge_new_count_fmt">%1$s جديد</string>
+
+    <string name="adm_search_hint">ابحث عن طلب، عميل، مندوب...</string>
+    <string name="adm_filter_new">مستنية سعر</string>
+    <string name="adm_filter_active">جارية</string>
+    <string name="adm_filter_all">الكل</string>
+
+    <string name="adm_ord_waiting_price">مستني سعر</string>
+    <string name="adm_ord_new_badge">جديد الآن</string>
+    <string name="adm_ord_from_lbl">من:</string>
+    <string name="adm_ord_to_lbl">إلى:</string>
+    <string name="adm_ord_price_lbl">سعر التوصيل</string>
+    <string name="adm_ord_price_ph">اكتب سعر التوصيل</string>
+    <string name="adm_ord_send_price">ابعت السعر للعميل</string>
+    <string name="adm_ord_set_price">حدد السعر</string>
+    <string name="adm_ord_empty_new">مفيش طلبات مستنية سعر دلوقتي</string>
+    <string name="adm_ord_empty_all">مفيش طلبات مطابقة للبحث</string>
+    <string name="adm_ord_customer_fallback">عميل</string>
+
+    <string name="adm_pay_empty">مفيش تحويلات مستنية تأكيد</string>
+    <string name="adm_pay_wallet_etisalat">تحويل محفظة اتصالات كاش</string>
+    <string name="adm_pay_wallet_vodafone">تحويل محفظة فودافون كاش</string>
+    <string name="adm_pay_wallet_instapay">تحويل انستاباي</string>
+    <string name="adm_pay_sender_lbl">الرقم اللي حوّل منه:</string>
+    <string name="adm_pay_shot_loading">بنجهز صورة التحويل…</string>
+    <string name="adm_pay_shot_ready">صورة التحويل مرفوعة — اضغط معاينة</string>
+    <string name="adm_pay_shot_none">مفيش صورة مرفوعة مع التحويل</string>
+    <string name="adm_pay_shot_failed">مش قادرين نفتح صورة التحويل</string>
+    <string name="adm_pay_preview_btn">معاينة الصورة</string>
+    <string name="adm_pay_approve_btn">تأكيد التحويل</string>
+    <string name="adm_pay_reject_btn">رفض</string>
+    <string name="adm_pay_confirm_reject_btn">تأكيد الرفض</string>
+    <string name="adm_pay_cancel_btn">إلغاء</string>
+    <string name="adm_pay_reject_ph">اكتب سبب الرفض للعميل</string>
+
+    <string name="adm_quick_couriers">المندوبين</string>
+    <string name="adm_quick_couriers_sub">إدارة وإضافة</string>
+    <string name="adm_quick_customers">العملاء</string>
+    <string name="adm_quick_customers_sub">عرض البيانات</string>
+    <string name="adm_quick_payments">المدفوعات</string>
+    <string name="adm_quick_payments_sub">تأكيد التحويل</string>
+    <string name="adm_quick_settings">الإعدادات</string>
+    <string name="adm_quick_settings_sub">بيانات المتجر</string>
+
+    <string name="adm_nav_home">الرئيسية</string>
+    <string name="adm_nav_orders">الطلبات</string>
+    <string name="adm_nav_payments">المدفوعات</string>
+    <string name="adm_nav_manage">الإدارة</string>
+
+    <string name="adm_team_title">المناديب</string>
+    <string name="adm_team_add_btn">+ إضافة مندوب</string>
+    <string name="adm_team_empty">مفيش مناديب متسجلين لسه</string>
+    <string name="adm_team_available">متاح الآن</string>
+    <string name="adm_team_busy">مشغول</string>
+    <string name="adm_create_title">إضافة حساب مندوب</string>
+    <string name="adm_create_name">الاسم</string>
+    <string name="adm_create_phone">رقم الموبايل</string>
+    <string name="adm_create_code">كود المندوب (اختياري)</string>
+    <string name="adm_create_code_ph">WSL-DRV-01</string>
+    <string name="adm_create_vehicle">المركبة</string>
+    <string name="adm_create_vehicle_ph">موتوسيكل</string>
+    <string name="adm_create_password">الباسورد</string>
+    <string name="adm_create_hint">المندوب بيدخل برقم الموبايل ده والباسورد اللي هتكتبه هنا.</string>
+    <string name="adm_create_submit">اعمل حساب المندوب</string>
+    <string name="adm_create_working">بنعمل الحساب…</string>
+
+    <string name="adm_cust_title">العملاء</string>
+    <string name="adm_cust_empty">مفيش عملاء متسجلين لسه</string>
+    <string name="adm_cust_no_phone">بدون رقم</string>
+    <string name="adm_cust_last_addr_fmt">آخر عنوان: %1$s</string>
+    <string name="adm_cust_no_addr">مفيش عنوان لسه</string>
+    <string name="adm_cust_no_orders">مفيش طلبات</string>
+    <string name="adm_cust_orders_fmt">%1$s طلب</string>
+
+    <string name="adm_set_title">الإعدادات — بيانات الدفع</string>
+    <string name="adm_set_holder">اسم صاحب المحفظة</string>
+    <string name="adm_set_holder_ph">وصلي</string>
+    <string name="adm_set_etisalat">رقم اتصالات كاش</string>
+    <string name="adm_set_vodafone">رقم فودافون كاش</string>
+    <string name="adm_set_instapay">عنوان انستاباي</string>
+    <string name="adm_set_instapay_ph">name@instapay</string>
+    <string name="adm_set_area">المنطقة اللي بتظهر في الهيدر</string>
+    <string name="adm_set_area_ph">القناطر الخيرية</string>
+    <string name="adm_set_scope">سطر نطاق التوصيل</string>
+    <string name="adm_set_scope_ph">توصيل داخل المدينة</string>
+    <string name="adm_set_hours">مواعيد الشغل</string>
+    <string name="adm_set_hours_ph">من ١٠ ص لـ ١٢ بالليل</string>
+    <string name="adm_set_whatsapp">رقم واتساب</string>
+    <string name="adm_set_whatsapp_ph">201065290347</string>
+    <string name="adm_set_save_btn">حفظ بيانات الدفع</string>
+    <string name="adm_set_saved_badge">اتحفظت</string>
+    <string name="adm_sign_out">تسجيل خروج</string>
+
+    <string name="adm_toast_price_required">اكتب سعر التوصيل الأول</string>
+    <string name="adm_toast_price_sent">اتبعت السعر للعميل، مستني موافقته</string>
+    <string name="adm_toast_price_failed">مقدرناش نحفظ السعر، جرب تاني</string>
+    <string name="adm_toast_proof_missing">مفيش صف تحويل للطلب ده</string>
+    <string name="adm_toast_proof_approved">اتأكد التحويل، المندوب هيتحرك</string>
+    <string name="adm_toast_proof_rejected">اترفض التحويل، والسبب وصل للعميل</string>
+    <string name="adm_toast_reject_short">اكتب سبب الرفض الأول عشان العميل يعرفه</string>
+    <string name="adm_toast_settings_saved">اتحفظت بيانات الدفع، والعميل هيشوفها فورًا</string>
+    <string name="adm_toast_settings_failed">النشر على السيرفر فشل، جرب تاني</string>
+    <string name="adm_toast_bell_fmt">عندك %1$s طلبات جديدة و%2$s تحويلات مستنية</string>
+    <string name="adm_toast_bell_empty">مفيش تنبيهات جديدة دلوقتي</string>
+    <string name="adm_err_holder_required">اسم صاحب المحفظة مطلوب</string>
+    <string name="adm_err_etisalat_invalid">رقم اتصالات لازم ١١ رقم ويبدأ بـ 01</string>
+    <string name="adm_err_vodafone_invalid">رقم فودافون لازم ١١ رقم ويبدأ بـ 01</string>
+    <string name="adm_err_name_required">اكتب الاسم</string>
+    <string name="adm_err_phone_invalid">رقم الموبايل مش مظبوط</string>
+    <string name="adm_err_pass_short">الباسورد لازم ٦ حروف على الأقل</string>
+    <string name="adm_cd_add_courier">إضافة مندوب</string>
+    <string name="adm_cd_receipt">صورة التحويل</string>
+</resources>
+

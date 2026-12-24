@@ -1,0 +1,6 @@
+{
+  "name": "وصلي",
+  "description": "تطبيق وصلي للتوصيل السريع والمشاوير في القناطر الخيرية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
